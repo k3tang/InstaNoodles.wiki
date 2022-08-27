@@ -2,7 +2,7 @@ InstaNoodles is a clone of an eCommerce website, FutureNoodles, that allows for 
 
 ### 1.Hosting on Heroku (9/2/2022)
 
-### 2.New account creation, login, and guest/demo login feature (9/2/2022, 2 days (and weekend)
+### 2.New account creation, login, and guest/demo login feature (9/2/2022, 2 days (and weekend))
 * Users can create a new account, login, and logout 
 * Users can use the demo login feature to use the website 
 
@@ -15,7 +15,7 @@ InstaNoodles is a clone of an eCommerce website, FutureNoodles, that allows for 
 * Users can checkout the cart 
 
 ### 5.Reviews (9/12/2022, 2 days)
-* Users can leave reviews on products.
+* Users can create, edit and delete their reviews on products
 
 ### 6.Recipe Listings (9/14/2022, 2 days)
 * Users can view recipes 
