@@ -8,23 +8,19 @@ InstaNoodles is a clone of an eCommerce website, FutureNoodles, that allows for 
 
 ### 3.Product Listings (9/6/2022, 2 days)
 * Users can view product listings 
-* Users can leave a review on the products 
+* Products are sorted by category
 
 ### 4.Cart (9/8/2022, 2 days)
 * Users can add and remove multiple products to cart 
 * Users can checkout the cart 
 
-### 5.Home Page (9/12/2022, 2 days)
-* Users can view home page with product introduction
-* Users can interact with various buttons linking to other features of the website 
+### 5.Reviews (9/12/2022, 2 days)
+* Users can leave reviews on products.
 
 ### 6.Recipe Listings (9/14/2022, 2 days)
 * Users can view recipes 
 
-### 7.Dashboard (9/16/2022, 1 day)
-* Users can view their private dashboard and see their order history
-
-###  8.Production README (9/17/2022, 0.5 days)
+###  7.Production README (9/16/2022, 0.5 days)
 
 
 
