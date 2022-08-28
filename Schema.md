@@ -15,6 +15,7 @@ Postgres Database Schema
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_one shopping session`
+* `has_many reviews`
 
 ## `shopping session` 
 
@@ -105,6 +106,20 @@ Postgres Database Schema
 
 * foreign key `order_id`
 * `belongs_to order_details`
+
+## `reviews`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | bigint    | not null, primary key |
+| `review`      | text      | not null              |
+| `user_id`     | bigint    | not null              |
+| `created_at`  | timestamp | not null              |
+| `modified_at` | timestamp | not null              |
+
+* foreign key `user_id`
+* `belongs_to user`
+
 
 
 
