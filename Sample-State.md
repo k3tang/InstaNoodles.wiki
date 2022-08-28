@@ -1,4 +1,5 @@
-``` js 
+``` js
+
 {
     entities: {
         users: {
@@ -80,6 +81,14 @@
                 amount: 100.00,
                 status: 'unpaid',
                 paymentType: 'Visa'
+            }
+        },
+        reviews: {
+            1: {
+                id: 1,
+                review: 'leveled up noodles with curry',
+                userId: 1,
+                productId: 2
             }
         }
     }
