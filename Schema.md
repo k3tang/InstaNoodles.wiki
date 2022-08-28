@@ -114,6 +114,7 @@ Postgres Database Schema
 | `id`          | bigint    | not null, primary key |
 | `review`      | text      | not null              |
 | `user_id`     | bigint    | not null              |
+| `product_id`  | bigint    | not null              |
 | `created_at`  | timestamp | not null              |
 | `modified_at` | timestamp | not null              |
 
