@@ -1,5 +1,3 @@
-``` js
-
 {
     entities: {
         users: {
@@ -87,11 +85,12 @@
             1: {
                 id: 1,
                 review: 'leveled up noodles with curry',
+                rating: 5,
                 userId: 1,
                 productId: 2
             }
         }
-    }
+    },
     session: { currentUserId: 1},
     errors: {
         login: ['Incorrect username/password combination'],
@@ -101,5 +100,3 @@
         loading: true/false
     }
 }
-
-```
