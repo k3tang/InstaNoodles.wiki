@@ -110,14 +110,14 @@ Postgres Database Schema
 
 ## `reviews`
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | bigint    | not null, primary key          |
-| `review`      | text      | not null                       |
-| `user_id`     | bigint    | not null, foreign key, indexed |
-| `product_id`  | bigint    | not null, foreign key, indexed |
-| `created_at`  | timestamp | not null                       |
-| `modified_at` | timestamp | not null                       |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | bigint    | not null, primary key |
+| `review`      | text      | not null              |
+| `user_id`     | bigint    | not null              |
+| `rating`      | integer   | not null              |
+| `created_at`  | timestamp | not null              |
+| `modified_at` | timestamp | not null              |
 
 * foreign key `user_id`
 * foreign key `product_id`
