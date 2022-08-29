@@ -1,3 +1,4 @@
+``` js
 {
     entities: {
         users: {
@@ -100,3 +101,4 @@
         loading: true/false
     }
 }
+```
