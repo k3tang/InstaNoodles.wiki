@@ -95,7 +95,8 @@
     session: { currentUserId: 1},
     errors: {
         login: ['Incorrect username/password combination'],
-        paymentForm: ['Missing field(s) in form']
+        paymentForm: ['Missing field(s) in form'],
+        reviewForm: ['Missing fields(s) in review']
     },
     ui: {
         loading: true/false
