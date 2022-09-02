@@ -1,7 +1,7 @@
 # API Endpoints
 
 ## users 
-- `GET /api/users` - returns user information of history orders 
+- `GET /api/users/:id` - returns user information of history orders 
 - `POST /api/users` - sign up
 
 ## session
