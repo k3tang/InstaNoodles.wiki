@@ -4,13 +4,14 @@
   * SessionForm
 * /account/signup
   * SessionForm
-* /users/userId
-  * UserProfile
-* /product/productId
+* /account
+  * UserInfo
+* /products
+  * ProductIndex
   * ProductIndexItem
-  * ProductItem
-* /cartItems/cartItemId
+* /products/:productId
+  * ProductShow
+* /cart
   * CartIndex
-  * CartIndexId
 
 
