@@ -8,17 +8,10 @@
                 name: 'Noodle Lover'
             }
         },
-        shoppingSession: {
-            1: {
-                id: 1,
-                userId: 1,
-                total: 100.00
-            }
-        },
         cartItem: {
             1: {
                 id: 1,
-                sessionId: 1,
+                userId: 1,
                 productId: 2,
                 quantity: 5
             }
