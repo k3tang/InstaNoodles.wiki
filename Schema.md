@@ -17,33 +17,19 @@ Postgres Database Schema
 * `has_one shopping session`
 * `has_many reviews`
 
-## `shopping session` 
-
-| column name  | data type | details                            |
-|--------------|-----------|------------------------------------|
-| `id`         | bigint    | not null, primary key              |
-| `user_id`    | bigint    | default null, foreign key, indexed |
-| `total`      | decimal   | not null, default '0.00'           |
-| `created_at` | timestamp | not null                           |
-| `modified_at`| timestamp | not null                           |
-
-* unique key `session_index` (`id`,`user_id`)
-* foreign key  `user_id`
-* `belongs_to users`
-* `has_many cart_items`
 
 ## `cart_item`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
-| `session_id`  | bigint    | not null, foreign key, indexed |
+| `user_id`     | bigint    | not null, foreign key, indexed |
 | `product_id`  | bigint    | not null, foreign key, indexed |
 | `quantity`    | int       | not null                       |
 | `created_at`  | timestamp | not null                       |
 | `modified_at` | timestamp | not null                       |
 
-* foreign key `session_id`
+* foreign key `user_id`
 * foreign key `product_id`
 * `belongs_to shopping_session`
 * `belongs_to product`
