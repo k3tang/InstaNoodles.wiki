@@ -45,7 +45,7 @@ Postgres Database Schema
 | `created_at`  | timestamp | not null              |
 | `modified_at` | timestamp | not null              |
 
-* `has_many shopping_sessions`
+* `has_many carts`
 * `has_many reviews`
 
 ## `order_items` 
