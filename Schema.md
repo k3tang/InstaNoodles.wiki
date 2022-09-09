@@ -31,7 +31,7 @@ Postgres Database Schema
 
 * foreign key `user_id`
 * foreign key `product_id`
-* `belongs_to shopping_session`
+* `belongs_to user`
 * `belongs_to product`
 
 ## `product` 
