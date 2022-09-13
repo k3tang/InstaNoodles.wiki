@@ -99,7 +99,7 @@ Postgres Database Schema
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
-| `body`      | text      | not null                       |
+| `body`        | text      | not null                       |
 | `user_id`     | bigint    | not null, foreign key, indexed |
 | `product_id`  | bigint    | not null, foreign key, indexed |
 | `rating`      | integer   | not null                       |
