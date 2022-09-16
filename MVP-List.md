@@ -17,8 +17,8 @@ InstaNoodles is a clone of an eCommerce website, FutureNoodles, that allows for 
 ### 5.Reviews (9/12/2022, 2 days)
 * Users can create, edit and delete their reviews on products
 
-### 6.Recipe Listings (9/14/2022, 2 days)
-* Users can view recipes 
+### 6.Search Bar(9/14/2022, 2 days)
+* Users can search for product listings.
 
 ###  7.Production README (9/16/2022, 0.5 days)
 
