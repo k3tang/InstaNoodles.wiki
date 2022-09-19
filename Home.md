@@ -2,7 +2,7 @@ Welcome to the InstaNoodles wiki!
 
 # InstaNoodles Design Documents 
 
-[InstaNoodles Heroku]() (this link doesn't work yet!)
+[InstaNoodles Heroku]() (https://instanoodles.herokuapp.com)
 
 * [MVP List](mvp-list)
 * [Schema](schema)
